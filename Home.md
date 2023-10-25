@@ -4,6 +4,6 @@ Welcome to the leetcode wiki!
 * Data Structure:method for store information
 
 
-## Reference Website:
+### Reference Website
 * [https://leetcode.com/](https://leetcode.com/)
 * [https://www.geeksforgeeks.org/data-structures/?ref=lbp](https://www.geeksforgeeks.org/data-structures/?ref=lbp)
